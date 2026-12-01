@@ -1,5 +1,5 @@
 {
-  "version": "1.7.8",
-  "url": "https://github.com/EAXMAX123/eam-update/releases/download/v1.7.8/EAXManager-v1.7.8.apk",
-  "notes": "点搜索框展开最近 6 条记录，点外面收起，每条可单独删除。\n选一张图后自动查可用线路，汇总出处候选。\n调整主页面切换和底栏选中动画。\n修复 Android 本机文字识别失败。\n修复打包不同选集时 PDF 串包的问题。\n下载缺页后，重试可补齐缺的页。"
+  "version": "1.7.9",
+  "url": "https://github.com/EAXMAX123/eam-update/releases/download/v1.7.9/EAXManager-v1.7.9.apk",
+  "notes": "底部导航换上黑金角色图标，选中时亮金。\n更换桌面和应用内的 EAX 管理器图标。\nJM 下载拿不到图片清单时自动换线路重试。"
 }
