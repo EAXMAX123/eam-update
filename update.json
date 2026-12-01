@@ -1,5 +1,5 @@
 {
-  "version": "1.7.9",
-  "url": "https://github.com/EAXMAX123/eam-update/releases/download/v1.7.9/EAXManager-v1.7.9.apk",
-  "notes": "底部导航换上黑金角色图标，选中时亮金。\n更换桌面和应用内的 EAX 管理器图标。\nJM 下载拿不到图片清单时自动换线路重试。"
+  "version": "1.7.10",
+  "url": "https://github.com/EAXMAX123/eam-update/releases/download/v1.7.10/EAXManager-v1.7.10.apk",
+  "notes": "赞助者奖励新增「黑金」角色皮肤，解锁后可选用。\n恢复默认底栏和应用内的原版图标。"
 }
