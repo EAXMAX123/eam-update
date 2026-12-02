@@ -1,5 +1,5 @@
 {
-  "version": "1.7.10",
-  "url": "https://github.com/EAXMAX123/eam-update/releases/download/v1.7.10/EAXManager-v1.7.10.apk",
-  "notes": "赞助者奖励新增「黑金」角色皮肤，解锁后可选用。\n恢复默认底栏和应用内的原版图标。"
+  "version": "1.8.1",
+  "url": "https://github.com/EAXMAX123/eam-update/releases/download/v1.8.1/EAXManager-v1.8.1.apk",
+  "notes": "新增 Hitomi 源，可以搜索、下载漫画，下载后可离线阅读。\n阅读器右上角新增「阅读方向」，可选从左往右或从右往左翻页，自动记住方向和页码。"
 }
