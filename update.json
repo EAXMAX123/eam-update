@@ -1,5 +1,5 @@
 {
-  "version": "1.8.5",
-  "url": "https://github.com/EAXMAX123/eam-update/releases/download/v1.8.5/EAXManager-v1.8.5.apk",
-  "notes": "搜索来源集中到一个多选面板。书架按窗口宽度排列封面，关闭封面后显示紧凑列表。下载页支持按任务状态筛选，设置分为七组。\n沿用原包名和签名，可覆盖安装。"
+  "version": "2.0.0",
+  "url": "https://github.com/EAXMAX123/eam-update/releases/download/v2.0.0/EAXManager-v2.0.0.apk",
+  "notes": "新版导航支持拖动切换，书架可切换封面和列表，阅读进度条支持预览跳页。在设置的「外观」里可开启「减少动态效果」。\n沿用原包名、图标和签名，请直接覆盖安装。"
 }
