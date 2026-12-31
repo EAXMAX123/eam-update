@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
-  "url": "https://github.com/EAXMAX123/eam-update/releases/download/win-v2.0.0/EAXManager-Windows-v2.0.0.zip",
-  "notes": "侧栏导航和窗口控件重新排版，书架可切换封面和列表，阅读进度条支持预览跳页。在设置的「外观」里可开启「减少动态效果」。\n退出旧版，完整解压后运行 EAXManager.exe。"
+  "version": "2.1.0",
+  "url": "https://github.com/EAXMAX123/eam-update/releases/download/win-v2.1.0/EAXManager-Windows-v2.1.0.zip",
+  "notes": "新增六个漫画来源，公开章节支持在线阅读和按话下载。原有选择会保留，可在「发现 → 搜索 → 来源」选择「仅漫画」并点「完成」。已有有效赞助密钥可解锁「关于 → live2D」。\n退出旧版，将 ZIP 完整解压到新文件夹后运行 EAXManager.exe。请勿单独移动 EXE。"
 }

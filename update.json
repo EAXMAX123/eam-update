@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
-  "url": "https://github.com/EAXMAX123/eam-update/releases/download/v2.0.0/EAXManager-v2.0.0.apk",
-  "notes": "新版导航支持拖动切换，书架可切换封面和列表，阅读进度条支持预览跳页。在设置的「外观」里可开启「减少动态效果」。\n沿用原包名、图标和签名，请直接覆盖安装。"
+  "version": "2.1.0",
+  "url": "https://github.com/EAXMAX123/eam-update/releases/download/v2.1.0/EAXManager-v2.1.0.apk",
+  "notes": "新增六个漫画来源，公开章节支持在线阅读和按话下载。原有选择会保留，可在「发现 → 搜索 → 来源」选择「仅漫画」并点「完成」。已有有效赞助密钥可解锁「关于 → live2D」。修复安卓加载互动角色时闪退的问题。\n适用于 Android 7.0 及以上 64 位设备（arm64-v8a、x86_64）。沿用原包名、图标和签名，请直接覆盖安装，无需卸载旧版。"
 }
